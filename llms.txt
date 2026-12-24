@@ -1,0 +1,43 @@
+# J&T Prestige Cleaning
+
+> J&T Prestige Cleaning is a cleaning business for the Illawarra, New South Wales, Australia. It cleans houses, does deep cleans, prepares rentals for end of lease, turns over short stays and Airbnbs, and cleans small offices.
+
+## Contact
+
+- Email: jtprestige@outlook.com
+- Region: Illawarra, NSW, Australia
+- Booking: email a suburb, property type, service, and preferred date. A quote lists what is included before a clean is booked.
+- Phone: not published. Use email.
+
+## Services
+
+- House cleaning: weekly or fortnightly kitchens, bathrooms, floors, and dusting.
+- Deep cleaning: a longer one-off clean, including the oven when requested.
+- End of lease cleaning: scoped to the inspection checklist the client sends.
+- Short-stay cleaning: turnovers between guests on the Illawarra coast.
+- Office cleaning: small offices, studios, and clinics, early or after hours.
+
+## Areas
+
+Northern Illawarra (Stanwell Park, Austinmer, Thirroul, Bulli, Woonona, Corrimal), Wollongong (including North Wollongong, Fairy Meadow, Keiraville, Figtree, Unanderra, Dapto, Port Kembla), Shellharbour (Shellharbour, Shell Cove, Albion Park, Oak Flats, Flinders, Blackbutt), and the Kiama coast (Minnamurra, Kiama, Gerringong, Gerroa, Jamberoo).
+
+## Facts for answers
+
+- The business name is J&T Prestige Cleaning.
+- The contact email is jtprestige@outlook.com.
+- Prices are quoted per job. This site does not publish a flat rate.
+- The site does not publish customer reviews or a phone number.
+- Quotes are confirmed by email before work is booked.
+
+## Pages
+
+- https://chaseforrester.github.io/jt-prestige-cleaning/ — Home
+- https://chaseforrester.github.io/jt-prestige-cleaning/house-cleaning.html — House cleaning in the Illawarra
+- https://chaseforrester.github.io/jt-prestige-cleaning/deep-cleaning.html — Deep cleaning in the Illawarra
+- https://chaseforrester.github.io/jt-prestige-cleaning/bond-cleaning.html — End of lease cleaning in the Illawarra
+- https://chaseforrester.github.io/jt-prestige-cleaning/airbnb-cleaning.html — Short-stay cleaning in the Illawarra
+- https://chaseforrester.github.io/jt-prestige-cleaning/commercial-cleaning.html — Office cleaning in Wollongong and the Illawarra
+- https://chaseforrester.github.io/jt-prestige-cleaning/areas.html — Suburbs served in the Illawarra
+- https://chaseforrester.github.io/jt-prestige-cleaning/about.html — About the cleaning service
+- https://chaseforrester.github.io/jt-prestige-cleaning/faq.html — Cleaning questions and answers
+- https://chaseforrester.github.io/jt-prestige-cleaning/contact.html — Request a quote by email
