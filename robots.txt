@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chaseforrester.github.io/jt-prestige-cleaning/sitemap.xml
+Sitemap: https://www.jtpcleaning.com.au/sitemap.xml
